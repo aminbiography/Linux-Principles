@@ -3,6 +3,8 @@
   <img src="https://img.shields.io/static/v1?label=Project&amp;message=Linux%20%26%20Cybersecurity&amp;color=purple&amp;style=for-the-badge&amp;labelColor=green" alt="Project - Linux & Cybersecurity">
 </p>
 
+---
+
 # Linux Principles               
 
 This repository documents **essential Linux knowledge** required for **Cyber Threat**, SOC operations, threat hunting, and security automation.
